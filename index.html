@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div class="container">
+
+    <div class="add-box">
+        <h3>Add Student</h3>
+        <div class="inputs">
+            <input type="text" id="name" placeholder="Name">
+            <input type="number" id="age" placeholder="Age">
+            <input type="number" id="marks" placeholder="Marks">
+        </div>
+        <button id="addBtn">Add Student</button>
+    </div>
+
+    <div class="list-box">
+        <h3>Student List</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Marks</th>
+                    <th>Result</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable"></tbody>
+
+        </table>
+
+        <p id="total"></p>
+    </div>
+
+</div>
+    <script src="app.js"></script>
+</body>
+</html
